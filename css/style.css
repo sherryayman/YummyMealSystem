@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+}
+header{
+    width: 65px;
+    height: 100%;
+    background-color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    align-items: center;
+    transition: left 0.4s ease;
+    z-index: 9999;
+}
+#bars, #close{
+    cursor: pointer;
+}
+.icons a{
+    text-decoration: none;
+    color: black;
+}
+.links {
+    width: 250px;
+    height: 100vh;
+    background: black;
+    position: fixed;
+    top: 0;
+    left: -250px;        
+    transition: left 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 9999;
+}
+.show-sidebar {
+    left: 0px;  
+}
+.move-right{
+    left:250px
+}
+
+.links ul{
+    list-style: none;
+    padding: 20px 10px;
+}
+.links ul li{
+    padding:  10px;
+}
+.links ul a{
+    text-decoration: none;
+    color: white;
+}
+.input{
+    width: 100%;
+    border: 1px solid white;
+    border-radius: 10px;
+    background-color: transparent;
+    padding: 10px 20px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    color: white;
+}
+.input:focus{
+    border-color: #86b7fe;
+    outline: 0;
+    box-shadow: 0 0 0 rgba(13,110,253,0.25);
+}
+.layer{
+    background-color: rgba(255, 255, 255, 0.759);
+    top: 100%;
+    transition: all 0.8s;
+    -webkit-transition: all 0.8s;
+    -moz-transition: all 0.8s;
+    -ms-transition: all 0.8s;
+    -o-transition: all 0.8s;
+}
+.inner-search-section{
+    overflow: hidden;
+}
+.inner-search-section:hover .layer{
+    display: block;
+    top: 0;
+}
+.layer p{
+    font-size: 13px;
+}
+.inner-area i, .inner-ingred i{
+    font-size: 70px;
+}
+.contact-content{
+    margin-top: 20%;
+}
+.contact-content input{
+    border: none;    
+}
+.contact-content input:focus{
+    border-color: #86b7fe;
+    outline: 0;
+    box-shadow: 0 0 0 rgba(13,110,253,0.25);
+}
